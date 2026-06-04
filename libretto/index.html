@@ -3,15 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trieste Senza Sprechi — Fanzine</title>
+<title>Libro d'Artista</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/3/turn.min.js"></script>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   body {
-    background: #2d4a2d;
-    background-image: radial-gradient(ellipse at 30% 20%, #3a5e3a 0%, #1e341e 100%);
+    background: #242424;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -107,9 +106,6 @@
     <div class="page"><img src="./pages/page-12.jpg" alt="pagina"></div>
     <div class="page"><img src="./pages/page-13.jpg" alt="pagina"></div>
     <div class="page"><img src="./pages/page-14.jpg" alt="pagina"></div>
-    <div class="page"><img src="./pages/page-15.jpg" alt="pagina"></div>
-    <div class="page"><img src="./pages/page-16.jpg" alt="pagina"></div>
-
   </div>
 </div>
 
@@ -127,7 +123,7 @@
     const vh = window.innerHeight - vPad;
 
     // Pages are A6 portrait: 297.6 x 420.9 pts → aspect ~0.707 (w/h)
-    const pageAspect = 297.6 / 420.9;
+    const pageAspect = 1;
     const bookAspect = pageAspect * 2; // two pages open
 
     let width, height;
